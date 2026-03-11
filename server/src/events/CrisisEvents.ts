@@ -1,0 +1,8 @@
+export enum CrisisEventType {
+
+  BANK_RUN = "BANK_RUN",
+  MARGIN_CALL = "MARGIN_CALL",
+  FIRE_SALE = "FIRE_SALE",
+  FUNDING_FREEZE = "FUNDING_FREEZE"
+
+}
